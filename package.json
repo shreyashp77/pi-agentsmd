@@ -1,0 +1,9 @@
+{
+  "name": "pi-agentmd",
+  "version": "1.0.0",
+  "description": "Prompt template: scan a codebase and generate comprehensive AGENTS.md documentation",
+  "keywords": ["pi-package", "prompt", "agents.md", "documentation"],
+  "pi": {
+    "prompts": ["./prompts"]
+  }
+}
