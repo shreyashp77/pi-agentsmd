@@ -4,7 +4,7 @@ A [pi](https://pi.dev) prompt template that scans a codebase and generates compr
 
 ## What it does
 
-When you type `/agents` in pi, it instructs the AI to:
+When you type `/init` in pi, it instructs the AI to:
 
 1. Scan your entire codebase
 2. Generate structured `AGENTS.md` documentation covering architecture, entry points, commands, environment variables, conventions, and more
@@ -31,13 +31,13 @@ pi install -l npm:pi-agentmd
 After installing, open pi and type:
 
 ```
-/agents
+/init
 ```
 
 Or pass a specific path:
 
 ```
-/agents /path/to/project
+/init /path/to/project
 ```
 
 ## Development
@@ -62,7 +62,7 @@ Or add it to your `settings.json`:
 pi-agentmd/
 ├── package.json          # pi package manifest
 └── prompts/
-    └── agents.md         # prompt template
+    └── init.md           # prompt template
 ```
 
 ## License
